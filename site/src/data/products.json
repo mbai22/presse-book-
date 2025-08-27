@@ -1,0 +1,8 @@
+{
+  "products": [
+    { "id": 1, "name": "T-shirt Logo", "price": 25.00, "image": "https://picsum.photos/seed/tshirt/800/600" },
+    { "id": 2, "name": "Vinyle Edition Limitée", "price": 35.00, "image": "https://picsum.photos/seed/vinyl/800/600" },
+    { "id": 3, "name": "Affiche Signée", "price": 15.00, "image": "https://picsum.photos/seed/poster/800/600" }
+  ]
+}
+
